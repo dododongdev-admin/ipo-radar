@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:29:28.410646+00:00",
+  "updated": "2026-11-30T12:11:12.258194+00:00",
   "items": {
     "edgar:urn:tag:sec.gov,2008:accession-number=0001185185-26-004481": {
       "first_seen": "2026-10-01T15:44:51.087361+00:00",
@@ -2992,6 +2992,10 @@
     "edgar:urn:tag:sec.gov,2008:accession-number=0001493152-26-054462": {
       "first_seen": "2026-11-28T01:26:53.798361+00:00",
       "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-124587": {
+      "first_seen": "2026-11-30T12:11:12.119935+00:00",
+      "status": "8-A12B"
     }
   }
 }
