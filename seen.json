@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-01T19:53:38.666281+00:00",
+  "updated": "2026-12-02T15:58:13.184416+00:00",
   "items": {
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-106555": {
-      "first_seen": "2026-10-02T21:29:48.763570+00:00",
-      "status": "S-1"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001104659-26-113366": {
-      "first_seen": "2026-10-02T21:29:48.763610+00:00",
-      "status": "S-1"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001999371-26-022017": {
-      "first_seen": "2026-10-02T21:29:48.763616+00:00",
-      "status": "S-1"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001493152-26-045574": {
-      "first_seen": "2026-10-02T21:29:48.763619+00:00",
-      "status": "S-1"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001683168-26-007581": {
-      "first_seen": "2026-10-02T21:29:48.763623+00:00",
-      "status": "S-1"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001493152-26-045532": {
-      "first_seen": "2026-10-02T21:29:48.763625+00:00",
-      "status": "S-1"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001520138-26-000404": {
-      "first_seen": "2026-10-02T21:29:48.763628+00:00",
-      "status": "S-1"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-106329": {
-      "first_seen": "2026-10-02T21:29:48.763642+00:00",
-      "status": "F-1"
-    },
     "edgar:urn:tag:sec.gov,2008:accession-number=0001493152-26-045717": {
       "first_seen": "2026-10-05T15:57:00.118913+00:00",
       "status": "S-1"
@@ -2975,6 +2943,70 @@
     },
     "edgar:urn:tag:sec.gov,2008:accession-number=0001062993-26-006348": {
       "first_seen": "2026-12-01T19:53:38.542862+00:00",
+      "status": "8-A12B"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001493152-26-054904": {
+      "first_seen": "2026-12-02T15:58:13.123025+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-125682": {
+      "first_seen": "2026-12-02T15:58:13.123062+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001493152-26-054864": {
+      "first_seen": "2026-12-02T15:58:13.123067+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001437749-26-038585": {
+      "first_seen": "2026-12-02T15:58:13.123070+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001062993-26-006358": {
+      "first_seen": "2026-12-02T15:58:13.123073+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001437749-26-038575": {
+      "first_seen": "2026-12-02T15:58:13.123076+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001929980-26-000613": {
+      "first_seen": "2026-12-02T15:58:13.123078+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-125631": {
+      "first_seen": "2026-12-02T15:58:13.123086+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001104659-26-133428": {
+      "first_seen": "2026-12-02T15:58:13.123088+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001104659-26-133423": {
+      "first_seen": "2026-12-02T15:58:13.123092+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001999371-26-026704": {
+      "first_seen": "2026-12-02T15:58:13.123094+00:00",
+      "status": "8-A12B"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001737450-26-000027": {
+      "first_seen": "2026-12-02T15:58:13.123096+00:00",
+      "status": "8-A12B"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-125524": {
+      "first_seen": "2026-12-02T15:58:13.123099+00:00",
+      "status": "8-A12B"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001398344-26-020989": {
+      "first_seen": "2026-12-02T15:58:13.123101+00:00",
+      "status": "8-A12B"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001398344-26-020986": {
+      "first_seen": "2026-12-02T15:58:13.123103+00:00",
+      "status": "8-A12B"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001193125-26-483595": {
+      "first_seen": "2026-12-02T15:58:13.123105+00:00",
       "status": "8-A12B"
     }
   }
