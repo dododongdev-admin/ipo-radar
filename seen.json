@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-07T04:04:11.058450+00:00",
+  "updated": "2026-12-07T15:06:40.832034+00:00",
   "items": {
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-107694": {
-      "first_seen": "2026-10-08T10:28:12.796311+00:00",
-      "status": "S-1"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001185185-26-004642": {
-      "first_seen": "2026-10-08T10:28:12.796353+00:00",
-      "status": "S-1"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0000894189-26-029263": {
-      "first_seen": "2026-10-08T10:28:12.796371+00:00",
-      "status": "8-A12B"
-    },
     "edgar:urn:tag:sec.gov,2008:accession-number=0001193125-26-417752": {
       "first_seen": "2026-10-08T17:33:09.955602+00:00",
       "status": "S-1"
@@ -3004,6 +2992,34 @@
     "edgar:urn:tag:sec.gov,2008:accession-number=0001185185-26-005801": {
       "first_seen": "2026-12-05T09:12:50.130425+00:00",
       "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001104659-26-135046": {
+      "first_seen": "2026-12-07T15:06:40.550464+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001193125-26-488937": {
+      "first_seen": "2026-12-07T15:06:40.550498+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001193125-26-488910": {
+      "first_seen": "2026-12-07T15:06:40.550504+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-126990": {
+      "first_seen": "2026-12-07T15:06:40.550514+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001999371-26-027107": {
+      "first_seen": "2026-12-07T15:06:40.550520+00:00",
+      "status": "8-A12B"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001999371-26-027011": {
+      "first_seen": "2026-12-07T15:06:40.550523+00:00",
+      "status": "8-A12B"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001829126-26-013175": {
+      "first_seen": "2026-12-07T15:06:40.550525+00:00",
+      "status": "8-A12B"
     }
   }
 }
