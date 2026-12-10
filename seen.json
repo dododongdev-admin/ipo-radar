@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:33:25.220729+00:00",
+  "updated": "2026-12-10T20:10:11.450064+00:00",
   "items": {
     "finnhub:CTY:2026-10-16": {
       "first_seen": "2026-10-12T23:31:22.327069+00:00",
@@ -3007,6 +3007,38 @@
     },
     "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-127880": {
       "first_seen": "2026-12-10T04:33:25.077873+00:00",
+      "status": "8-A12B"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0002161470-26-000004": {
+      "first_seen": "2026-12-10T20:10:10.751221+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-128135": {
+      "first_seen": "2026-12-10T20:10:10.751254+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001493152-26-056126": {
+      "first_seen": "2026-12-10T20:10:10.751269+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001683168-26-009399": {
+      "first_seen": "2026-12-10T20:10:10.751274+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-128136": {
+      "first_seen": "2026-12-10T20:10:10.751278+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-128123": {
+      "first_seen": "2026-12-10T20:10:10.751282+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-128116": {
+      "first_seen": "2026-12-10T20:10:10.751286+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001193125-26-492980": {
+      "first_seen": "2026-12-10T20:10:10.751292+00:00",
       "status": "8-A12B"
     }
   }
