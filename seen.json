@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:01:27.521994+00:00",
+  "updated": "2026-12-17T23:35:30.712366+00:00",
   "items": {
     "edgar:urn:tag:sec.gov,2008:accession-number=0001683168-26-007941": {
       "first_seen": "2026-10-19T14:31:24.768015+00:00",
@@ -3039,6 +3039,22 @@
     },
     "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-130449": {
       "first_seen": "2026-12-17T20:01:27.302792+00:00",
+      "status": "8-A12B"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001193125-26-501563": {
+      "first_seen": "2026-12-17T23:35:30.481524+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001185185-26-006122": {
+      "first_seen": "2026-12-17T23:35:30.481547+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001539497-26-003359": {
+      "first_seen": "2026-12-17T23:35:30.481551+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001628280-26-080055": {
+      "first_seen": "2026-12-17T23:35:30.481566+00:00",
       "status": "8-A12B"
     }
   }
