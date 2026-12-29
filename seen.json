@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-29T10:55:00.683350+00:00",
+  "updated": "2026-12-29T18:34:46.485890+00:00",
   "items": {
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-113954": {
-      "first_seen": "2026-10-30T13:25:12.593304+00:00",
-      "status": "S-1"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-114072": {
-      "first_seen": "2026-10-30T13:25:12.593349+00:00",
-      "status": "424B4"
-    },
-    "edgar:urn:tag:sec.gov,2008:accession-number=0001185185-26-005084": {
-      "first_seen": "2026-10-30T13:25:12.593357+00:00",
-      "status": "8-A12B"
-    },
     "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-114238": {
       "first_seen": "2026-10-30T18:44:57.754167+00:00",
       "status": "S-1"
@@ -2855,6 +2843,34 @@
     },
     "edgar:urn:tag:sec.gov,2008:accession-number=0001493152-26-058415": {
       "first_seen": "2026-12-29T03:08:31.626601+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001185185-26-006276": {
+      "first_seen": "2026-12-29T18:34:46.361947+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-133301": {
+      "first_seen": "2026-12-29T18:34:46.361980+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001193125-26-511076": {
+      "first_seen": "2026-12-29T18:34:46.361986+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001185185-26-006261": {
+      "first_seen": "2026-12-29T18:34:46.361989+00:00",
+      "status": "S-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001213900-26-133396": {
+      "first_seen": "2026-12-29T18:34:46.362000+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001829126-26-013890": {
+      "first_seen": "2026-12-29T18:34:46.362003+00:00",
+      "status": "F-1"
+    },
+    "edgar:urn:tag:sec.gov,2008:accession-number=0001493152-26-058548": {
+      "first_seen": "2026-12-29T18:34:46.362006+00:00",
       "status": "F-1"
     }
   }
